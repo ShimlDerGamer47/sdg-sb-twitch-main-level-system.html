@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitch Level System - Streamer.bot</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="Image Ordner/Website Icon Ordner/SDG Website Icon.png"
+    />
+    <link rel="stylesheet" href="streamer-bot-twitch-level-system.css" />
+    <style></style>
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script defer src="streamer-bot-twitch-level-system.js"></script>
+  </head>
+  <body>
+    <div id="alertLevelSystemContainerId" class="alert-level-system-container">
+      <audio
+        src="Alert Musik Ordner/Twitch Alert Sound.mp3"
+        id="alertLevelSystemId"
+        class="alert-level-system"
+        crossorigin="anonymous"
+        playsinline
+      ></audio>
+    </div>
+    <div id="mainContainerId" class="main-container">
+      <div id="subContainerId" class="sub-container">
+        <div
+          id="backgroundColorContainerId"
+          class="background-color-container"
+        ></div>
+        <div
+          id="backgroundCoverContainerId"
+          class="background-cover-container"
+        ></div>
+        <div
+          id="twitchBackgroundColorContainerId"
+          class="twitch-background-color-container"
+        >
+          <img
+            width="300"
+            height="300"
+            id="twitchProfileImgId"
+            src=""
+            alt=""
+            class="twitch-profile-img"
+            loading="eager"
+          />
+        </div>
+        <div
+          id="twitchProfileNameContainerId"
+          class="twitch-profile-name-container"
+        >
+          <h1 id="twitchProfileNameId" class="twitch-profile-name"></h1>
+        </div>
+        <div
+          id="twitchLevelStatusContainerId"
+          class="twitch-level-status-container"
+        >
+          <h2 id="twitchLevelStatusId" class="twitch-level-status"></h2>
+        </div>
+        <div
+          id="twitchLevelStatusTxtContainerId"
+          class="twitch-level-status-txt-container"
+        >
+          <h3 id="twitchLevelStatusTxtId" class="twitch-level-status-txt"></h3>
+        </div>
+        <div
+          id="twitchPrestigeTxtContainerId"
+          class="twitch-prestige-txt-container"
+        >
+          <h4 id="twitchPrestigeTxtId" class="twitch-prestige-txt"></h4>
+        </div>
+        <div
+          id="twitchLevelMainProgressContainerId"
+          class="twitch-level-main-progress-container"
+        >
+          <div
+            id="twitchLevelStartContainerId"
+            class="twitch-level-start-container"
+          >
+            <h5 id="twitchLevelStartId" class="twitch-level-start"></h5>
+          </div>
+          <div
+            id="twitchLevelProgressContainerId"
+            class="twitch-level-progress-container"
+          >
+            <progress
+              id="twitchLevelProgressId"
+              value="0"
+              max="100"
+              class="twitch-level-progress"
+            ></progress>
+          </div>
+          <div
+            id="twitchLevelMaxContainerId"
+            class="twitch-level-max-container"
+          >
+            <h5 id="twitchLevelMaxId" class="twitch-level-max"></h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
